@@ -12,5 +12,5 @@ Language: SQL, Python
 Database: Google BigQuery, PostgreSQL, MySQL
 Visualization: Tableau, Looker Studio
 👋🏻 Connect with Me
-Linkedin
-Hire me on Upwork
+[Linkedin](https://www.linkedin.com/in/arshsiddique/)
+
